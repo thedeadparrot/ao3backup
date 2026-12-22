@@ -4,6 +4,10 @@
 #
 #    pip-compile requirements.in
 #
+aiodns==4.0.4
+    # via scrapy
+aioftp==0.28.3
+    # via scrapy
 aiohappyeyeballs==2.7.1
     # via aiohttp
 aiohttp==3.14.5
@@ -26,11 +30,11 @@ brotli==1.2.1
 certifi==2026.10.23
     # via requests
 cffi==2.1.1
-    # via cryptography
-charset-normalizer==3.5.2
     # via
-    #   requests
-    #   scrapy
+    #   cryptography
+    #   pycares
+charset-normalizer==3.5.2
+    # via requests
 constantly==23.10.4
     # via twisted
 cryptography==50.0.2
@@ -46,6 +50,12 @@ defusedxml==0.7.1
     # via scrapy
 filelock==4.2.4
     # via tldextract
+formerly==0.1.0
+    # via scrapy
+frostwork==0.2.2
+    # via
+    #   scrapy
+    #   w3lib
 frozenlist==1.8.0
     # via
     #   aiohttp
@@ -96,6 +106,8 @@ propcache==0.5.4
     #   yarl
 protego==0.7.0
     # via scrapy
+pycares==5.2.1
+    # via aiodns
 pycparser==3.12
     # via cffi
 pydispatcher==2.0.7
@@ -112,7 +124,7 @@ requests==2.34.2
     #   tldextract
 requests-file==3.0.1
     # via tldextract
-scrapy==2.19.0
+scrapy==2.20.0
     # via -r requirements.in
 service-identity==26.1.0
     # via scrapy
@@ -129,11 +141,13 @@ typing-extensions==4.16.0
     #   aiohttp
     #   aiosignal
     #   beautifulsoup4
+    #   frostwork
     #   pyopenssl
+    #   scrapy
     #   twisted
 urllib3==2.8.0
     # via requests
-w3lib==2.5.0
+w3lib==2.6.0
     # via
     #   parsel
     #   scrapy
